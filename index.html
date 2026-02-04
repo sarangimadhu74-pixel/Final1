@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: #ffe6ec;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+        overflow: hidden;
+        transition: background 0.8s ease;
+    }
+
+    /* AFTER YES */
+    body.celebrate {
+        background: #ffd1dc url("doodle.png") center/cover no-repeat;
+        font-family: 'Trebuchet MS', 'Comic Sans MS', cursive;
+    }
+
+    .container {
+        background: rgba(255,255,255,0.9);
+        padding: 25px;
+        border-radius: 22px;
+        text-align: center;
+        width: 90%;
+        max-width: 340px;
+        z-index: 10;
+    }
+
+    h1 {
+        font-size: 26px;
+        color: #ff4d6d;
+        margin-bottom: 25px;
+    }
+
+    .btn-area {
+        position: relative;
+        height: 90px;
+    }
+
+    button {
+        padding: 13px 26px;
+        border: none;
+        border-radius: 30px;
+        font-size: 17px;
+        position: absolute;
+        top: 0;
+        cursor: pointer;
+    }
+
+    #yesBtn {
+        background: #ff4d6d;
+        color: white;
+        left: 15px;
+    }
+
+    #noBtn {
+        background: #ccc;
+        right: 15px;
+    }
+
+    .message {
+        display: none;
+        font-size: 24px;
+        font-weight: 900;
+        color: #ff2f5e;
+        line-height: 1.4;
+    }
+
+    /* Falling items */
+    .fall {
+        position: fixed;
+        top: -20px;
+        animation: fall linear forwards;
+        pointer-events: none;
+        z-index: 5;
+    }
+
+    @keyframes fall {
+        to {
+            transform: translateY(110vh) rotate(360deg);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1 id="question">Will you be my Valentine, Mittu? 💕</h1>
+
+    <div class="btn-area" id="area">
+        <button id="yesBtn">YES ❤️</button>
+        <button id="noBtn">NO 😤</button>
+    </div>
+
+    <div class="message" id="message">
+        REALLY???? 😍😍<br>
+        I thought you’d NEVER say YES 😌💖
+    </div>
+</div>
+
+<script>
+    const noBtn = document.getElementById("noBtn");
+    const area = document.getElementById("area");
+    const yesBtn = document.get
